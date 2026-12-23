@@ -1,16 +1,26 @@
-## Hi there 👋
+# 你好，我是 xfsmylq 👋
 
-<!--
-**xfsmylq/xfsmylq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> 一句话认识我：_（待填写：比如「做短剧/AI 工具的重度爱好者」）_
 
-Here are some ideas to get you started:
+## 🧭 关于我
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 目前的重点：_（待填写）_
+- 🌱 正在学习：_（待填写）_
+- 💡 关心的方向：AI 应用 · 自动化工作流 · 内容创作
+- 📫 联系我：_（待填写：邮箱 / 微信 / 其他）_
+
+## 🛠 技术栈
+
+_（待填写：比如 Python · JavaScript · PowerShell · 其他）_
+
+## 📌 这个仓库是什么
+
+我的个人主页仓库，用来放自我介绍、学习记录和项目索引。
+
+## ✨ 最近在做
+
+- _（待填写）_
+
+---
+
+<sub>README 由个人主页模板生成，可随时直接编辑。</sub>
